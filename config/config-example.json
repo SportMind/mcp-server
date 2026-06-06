@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "sportmind": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/sportmind-mcp-server/sportmind_mcp.py"
+      ],
+      "env": {
+        "SPORTMIND_LIBRARY_PATH": "/ABSOLUTE/PATH/TO/SportMind"
+      }
+    }
+  }
+}
